@@ -1,6 +1,6 @@
 cask "vibermate" do
-  version "0.1.39"
-  sha256 "4a69a5bad7fe8dd11c3558d51551c2b4896ab106752e51bdbad6e68eab979898"
+  version "0.1.40"
+  sha256 "dd7d14771b8a3fcfa0a6923f71dbd9c08317cd68a838f83a9645f66d43586468"
 
   url "https://github.com/vibe-agi/vibermate/releases/download/v#{version}/ViberMate_#{version}_universal.dmg"
   name "ViberMate"
